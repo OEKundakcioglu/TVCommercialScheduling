@@ -1,0 +1,154 @@
+{
+  "bestSolution" : {
+    "totalRevenue" : 1281955.925686198,
+    "assignments" : [ {
+      "inventoryId" : 0,
+      "commercialIds" : [ 121, 140, 109, 73, 37, 100, 160, 53, 119, 13 ]
+    }, {
+      "inventoryId" : 1,
+      "commercialIds" : [ 40, 131, 128, 15, 51 ]
+    }, {
+      "inventoryId" : 2,
+      "commercialIds" : [ 139, 17, 82, 142, 113, 110, 83, 26, 154, 39, 27, 88 ]
+    }, {
+      "inventoryId" : 3,
+      "commercialIds" : [ 111, 69, 71, 152, 161, 99, 16, 86, 123, 66, 159, 33 ]
+    }, {
+      "inventoryId" : 4,
+      "commercialIds" : [ 8, 127, 150, 91, 64, 21, 107, 149 ]
+    }, {
+      "inventoryId" : 5,
+      "commercialIds" : [ 124, 101, 116, 125, 57, 20, 52 ]
+    }, {
+      "inventoryId" : 6,
+      "commercialIds" : [ 75, 141, 105, 112 ]
+    }, {
+      "inventoryId" : 7,
+      "commercialIds" : [ 30, 70, 68, 65, 59, 67, 104, 72, 0, 95, 144, 56, 12 ]
+    }, {
+      "inventoryId" : 8,
+      "commercialIds" : [ 6, 79, 156, 77, 85, 84, 18, 92, 89, 46, 14, 136, 50 ]
+    }, {
+      "inventoryId" : 9,
+      "commercialIds" : [ 133, 102, 134 ]
+    }, {
+      "inventoryId" : 10,
+      "commercialIds" : [ 80, 58, 137, 22, 63, 97 ]
+    }, {
+      "inventoryId" : 11,
+      "commercialIds" : [ 93, 81, 94, 29, 118, 28, 153 ]
+    }, {
+      "inventoryId" : 12,
+      "commercialIds" : [ 31, 148, 23, 122, 24, 47, 78 ]
+    }, {
+      "inventoryId" : 13,
+      "commercialIds" : [ 135 ]
+    }, {
+      "inventoryId" : 14,
+      "commercialIds" : [ 76 ]
+    }, {
+      "inventoryId" : 15,
+      "commercialIds" : [ 108, 120, 132, 158, 147, 54, 74, 145, 146, 38, 138, 19 ]
+    }, {
+      "inventoryId" : 16,
+      "commercialIds" : [ 5, 62, 55, 60, 143, 96, 126, 129, 10, 45 ]
+    }, {
+      "inventoryId" : 17,
+      "commercialIds" : [ 155, 90, 98, 2, 151, 117, 35, 87, 106, 61, 41, 9 ]
+    } ]
+  },
+  "checkPoints" : [ {
+    "objective" : 1091157.1380721987,
+    "time" : 0.036
+  }, {
+    "objective" : 1168255.6281356532,
+    "time" : 0.054
+  }, {
+    "objective" : 1171705.5538865824,
+    "time" : 0.107
+  }, {
+    "objective" : 1194274.1244832906,
+    "time" : 0.116
+  }, {
+    "objective" : 1196861.9271614864,
+    "time" : 0.234
+  }, {
+    "objective" : 1217015.0067140975,
+    "time" : 0.415
+  }, {
+    "objective" : 1218839.6948816981,
+    "time" : 0.434
+  }, {
+    "objective" : 1221947.5757460957,
+    "time" : 1.288
+  }, {
+    "objective" : 1224405.1078294998,
+    "time" : 2.532
+  }, {
+    "objective" : 1229813.7211297979,
+    "time" : 3.234
+  }, {
+    "objective" : 1232993.0176152044,
+    "time" : 5.141
+  }, {
+    "objective" : 1239434.8254730566,
+    "time" : 5.339
+  }, {
+    "objective" : 1240797.2553178594,
+    "time" : 11.192
+  }, {
+    "objective" : 1244157.690021315,
+    "time" : 22.996
+  }, {
+    "objective" : 1245756.2897314879,
+    "time" : 23.836
+  }, {
+    "objective" : 1246030.449419363,
+    "time" : 35.913
+  }, {
+    "objective" : 1255506.5121458557,
+    "time" : 44.615
+  }, {
+    "objective" : 1281955.925686198,
+    "time" : 51.919
+  } ],
+  "additionalInformation" : {
+    "config" : {
+      "runInfo" : {
+        "instanceName" : "28",
+        "seed" : 2
+      },
+      "timeLimitSeconds" : 300,
+      "elitePoolSize" : 1,
+      "vndConfig" : {
+        "neighborhoodSkipProbability" : 0.0,
+        "neighborhoods" : [ ],
+        "strategy" : "FIRST",
+        "selector" : "ADAPTIVE(min=0.05)"
+      },
+      "lowerBound" : 0.5,
+      "upperBound" : 2.0,
+      "updateInterval" : 100
+    },
+    "searchStatistics" : {
+      "moveStatistics" : { },
+      "totalIterations" : 0,
+      "totalImprovements" : 0
+    },
+    "constructionStatistics" : {
+      "callCount" : 84686,
+      "totalTimeNanos" : 299777364775,
+      "totalRevenueGain" : 9.37347842548873E10
+    },
+    "localSearchStatistics" : {
+      "callCount" : 84686,
+      "totalTimeNanos" : 9468458,
+      "totalRevenueGain" : 0.0
+    },
+    "pathRelinkingStatistics" : {
+      "callCount" : 0,
+      "totalTimeNanos" : 0,
+      "totalRevenueGain" : 0.0
+    }
+  }
+}

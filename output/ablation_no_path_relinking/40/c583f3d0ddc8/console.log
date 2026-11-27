@@ -1,0 +1,102 @@
+[main] INFO scheduling.GraspMain - Instance: json_files/40.json
+[main] INFO scheduling.GraspMain - Output: output/ablation_no_path_relinking
+[main] INFO scheduling.GraspMain - Time limit: 300s | Seed: 2 | Threads: 1
+[main] INFO scheduling.GraspMain - Search mode: FIRST_IMPROVING | Selector: ADAPTIVE
+[main] INFO scheduling.GraspMain - Local search: true | Moves: [INSERT, INTER_SWAP, INTRA_SWAP, OUT_OF_POOL_SWAP, SHIFT, TRANSFER]
+[main] INFO scheduling.GraspMain - Elite pool size: 1 | Skip probability: 0.0
+[main] INFO scheduling.GraspMain - Alpha: [0.5, 2.0]
+[main] INFO scheduling.GraspMain - Adaptive: minMoveProbability=0.05, updateEveryNIter=100
+[main] INFO scheduling.GraspMain - Config: GRASP[Run[seed=2], elitePool=1, alpha=[0.5,2.0], upd=100, VND[FIRST, ADAPTIVE(min=0.05), skip=0.0, moves=[INSERT, INTER_SWAP, INTRA_SWAP, OUT_OF_POOL_SWAP, SHIFT, TRANSFER]]]
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 2.0s | Iteration: 100 | Rate: 50.6/s | Best: 1073052.82 | Found at: 1.7s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 4.8s | Iteration: 200 | Rate: 41.3/s | Best: 1075161.93 | Found at: 3.5s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 7.8s | Iteration: 300 | Rate: 38.4/s | Best: 1075202.59 | Found at: 5.1s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 11.1s | Iteration: 400 | Rate: 36.1/s | Best: 1075202.59 | Found at: 5.1s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 14.1s | Iteration: 500 | Rate: 35.5/s | Best: 1075202.59 | Found at: 5.1s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 17.3s | Iteration: 600 | Rate: 34.6/s | Best: 1075202.59 | Found at: 5.1s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 20.6s | Iteration: 700 | Rate: 34.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 24.3s | Iteration: 800 | Rate: 32.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 27.4s | Iteration: 900 | Rate: 32.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 30.5s | Iteration: 1000 | Rate: 32.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 33.7s | Iteration: 1100 | Rate: 32.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 36.8s | Iteration: 1200 | Rate: 32.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 40.0s | Iteration: 1300 | Rate: 32.5/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 43.4s | Iteration: 1400 | Rate: 32.2/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 46.8s | Iteration: 1500 | Rate: 32.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 50.1s | Iteration: 1600 | Rate: 31.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 53.5s | Iteration: 1700 | Rate: 31.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 56.8s | Iteration: 1800 | Rate: 31.7/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 60.0s | Iteration: 1900 | Rate: 31.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 62.9s | Iteration: 2000 | Rate: 31.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 66.0s | Iteration: 2100 | Rate: 31.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 69.3s | Iteration: 2200 | Rate: 31.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 72.7s | Iteration: 2300 | Rate: 31.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 76.0s | Iteration: 2400 | Rate: 31.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 78.9s | Iteration: 2500 | Rate: 31.7/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 82.0s | Iteration: 2600 | Rate: 31.7/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 85.4s | Iteration: 2700 | Rate: 31.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 88.3s | Iteration: 2800 | Rate: 31.7/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 91.6s | Iteration: 2900 | Rate: 31.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 94.9s | Iteration: 3000 | Rate: 31.6/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 98.3s | Iteration: 3100 | Rate: 31.5/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 101.5s | Iteration: 3200 | Rate: 31.5/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 104.7s | Iteration: 3300 | Rate: 31.5/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 107.9s | Iteration: 3400 | Rate: 31.5/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 111.2s | Iteration: 3500 | Rate: 31.5/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 114.6s | Iteration: 3600 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 117.8s | Iteration: 3700 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 120.9s | Iteration: 3800 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 124.2s | Iteration: 3900 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 127.5s | Iteration: 4000 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 130.6s | Iteration: 4100 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 133.7s | Iteration: 4200 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 137.0s | Iteration: 4300 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 140.2s | Iteration: 4400 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 143.5s | Iteration: 4500 | Rate: 31.4/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 146.8s | Iteration: 4600 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 150.0s | Iteration: 4700 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 153.4s | Iteration: 4800 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 156.5s | Iteration: 4900 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 159.6s | Iteration: 5000 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 163.1s | Iteration: 5100 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 166.3s | Iteration: 5200 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 169.5s | Iteration: 5300 | Rate: 31.3/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 172.8s | Iteration: 5400 | Rate: 31.2/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 176.7s | Iteration: 5500 | Rate: 31.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 180.1s | Iteration: 5600 | Rate: 31.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 183.2s | Iteration: 5700 | Rate: 31.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 186.4s | Iteration: 5800 | Rate: 31.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 189.8s | Iteration: 5900 | Rate: 31.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 193.2s | Iteration: 6000 | Rate: 31.1/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 196.6s | Iteration: 6100 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 199.9s | Iteration: 6200 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 203.2s | Iteration: 6300 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 206.7s | Iteration: 6400 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 209.7s | Iteration: 6500 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 213.0s | Iteration: 6600 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 216.4s | Iteration: 6700 | Rate: 31.0/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 219.9s | Iteration: 6800 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 223.3s | Iteration: 6900 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 226.5s | Iteration: 7000 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 230.0s | Iteration: 7100 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 233.4s | Iteration: 7200 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 236.9s | Iteration: 7300 | Rate: 30.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 240.0s | Iteration: 7400 | Rate: 30.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 243.0s | Iteration: 7500 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 246.1s | Iteration: 7600 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 249.2s | Iteration: 7700 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 252.3s | Iteration: 7800 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 255.9s | Iteration: 7900 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 259.2s | Iteration: 8000 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 262.4s | Iteration: 8100 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 265.7s | Iteration: 8200 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 269.2s | Iteration: 8300 | Rate: 30.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 272.3s | Iteration: 8400 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 275.6s | Iteration: 8500 | Rate: 30.8/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 278.7s | Iteration: 8600 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 281.7s | Iteration: 8700 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 284.9s | Iteration: 8800 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 288.2s | Iteration: 8900 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 291.5s | Iteration: 9000 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 294.9s | Iteration: 9100 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+[main] INFO scheduling.solver.heuristic.grasp.SingleThreadGraspAlgorithm - Elapsed: 298.2s | Iteration: 9200 | Rate: 30.9/s | Best: 1076828.51 | Found at: 17.4s
+Best revenue: 1076828.5116621023

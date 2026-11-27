@@ -1,0 +1,170 @@
+{
+  "bestSolution" : {
+    "totalRevenue" : 3116429.236061023,
+    "assignments" : [ {
+      "inventoryId" : 0,
+      "commercialIds" : [ 8, 110, 105, 70, 109, 68 ]
+    }, {
+      "inventoryId" : 1,
+      "commercialIds" : [ 131, 79, 111, 62, 87, 5, 71, 59, 43 ]
+    }, {
+      "inventoryId" : 2,
+      "commercialIds" : [ 42, 21, 54, 41, 132, 55, 51, 53, 117, 50, 83, 65, 94, 122, 33, 133, 19, 64 ]
+    }, {
+      "inventoryId" : 3,
+      "commercialIds" : [ 112, 72, 25, 113, 66, 78, 89, 120 ]
+    }, {
+      "inventoryId" : 4,
+      "commercialIds" : [ 58, 124, 121, 91, 26, 96, 134, 14, 36, 81, 97, 108, 107 ]
+    }, {
+      "inventoryId" : 5,
+      "commercialIds" : [ 0, 92, 129, 29, 114, 7, 24, 86, 130 ]
+    }, {
+      "inventoryId" : 6,
+      "commercialIds" : [ 11, 73, 101, 27, 123, 84, 37, 39, 100, 82, 74, 28 ]
+    }, {
+      "inventoryId" : 7,
+      "commercialIds" : [ 3, 126, 119, 106, 20, 116, 63, 85, 34, 9, 38, 67, 125 ]
+    }, {
+      "inventoryId" : 8,
+      "commercialIds" : [ 61, 2, 30, 35, 56, 95, 115, 40, 80, 17, 23 ]
+    }, {
+      "inventoryId" : 9,
+      "commercialIds" : [ 75, 52, 103, 99, 10 ]
+    }, {
+      "inventoryId" : 10,
+      "commercialIds" : [ 4 ]
+    }, {
+      "inventoryId" : 11,
+      "commercialIds" : [ 76 ]
+    }, {
+      "inventoryId" : 12,
+      "commercialIds" : [ 12, 18, 46, 102, 31, 128 ]
+    }, {
+      "inventoryId" : 13,
+      "commercialIds" : [ 44, 47, 45, 6, 48, 127, 49 ]
+    }, {
+      "inventoryId" : 14,
+      "commercialIds" : [ 69, 104, 16, 15, 88, 98, 90 ]
+    }, {
+      "inventoryId" : 15,
+      "commercialIds" : [ 13, 118, 77, 57, 93, 22 ]
+    } ]
+  },
+  "checkPoints" : [ {
+    "objective" : 2384555.262957641,
+    "time" : 0.033
+  }, {
+    "objective" : 3100183.3715204704,
+    "time" : 0.128
+  }, {
+    "objective" : 3116429.236061022,
+    "time" : 0.284
+  } ],
+  "additionalInformation" : {
+    "config" : {
+      "runInfo" : {
+        "instanceName" : "73",
+        "seed" : 0
+      },
+      "timeLimitSeconds" : 300,
+      "elitePoolSize" : 1,
+      "vndConfig" : {
+        "neighborhoodSkipProbability" : 0.0,
+        "strategy" : "FIRST",
+        "selector" : "ADAPTIVE(min=0.05)",
+        "neighborhoods" : [ "INSERT", "INTER_SWAP", "INTRA_SWAP", "OUT_OF_POOL_SWAP", "SHIFT", "TRANSFER" ]
+      },
+      "lowerBound" : 0.5,
+      "upperBound" : 2.0,
+      "updateInterval" : 100
+    },
+    "searchStatistics" : {
+      "moveStatistics" : {
+        "INSERT" : {
+          "attemptCount" : 4784931,
+          "successCount" : 3001449,
+          "totalTimeNanos" : 35134138547,
+          "gainSum" : 4.102586327302995E10,
+          "gainMin" : 1.6105500761041185,
+          "gainMax" : 87079.64327953054,
+          "gainMean" : 13668.68578244755,
+          "m2" : 1.9561269546525972E14,
+          "gainVariance" : 6.517275338186979E7
+        },
+        "INTER_SWAP" : {
+          "attemptCount" : 618346,
+          "successCount" : 618342,
+          "totalTimeNanos" : 7044230279,
+          "gainSum" : 1.873833481122993E9,
+          "gainMin" : 9.094947017729282E-13,
+          "gainMax" : 63158.355842668956,
+          "gainMean" : 3030.4159852043776,
+          "m2" : 1.2206927115402232E13,
+          "gainVariance" : 1.974138440442705E7
+        },
+        "INTRA_SWAP" : {
+          "attemptCount" : 415528,
+          "successCount" : 415360,
+          "totalTimeNanos" : 1690997766,
+          "gainSum" : 1.734532605242491E8,
+          "gainMin" : 9.094947017729282E-13,
+          "gainMax" : 14599.98213937752,
+          "gainMean" : 417.59741073823017,
+          "m2" : 2.1308565869932837E11,
+          "gainVariance" : 513014.39401802863
+        },
+        "OUT_OF_POOL_SWAP" : {
+          "attemptCount" : 838074,
+          "successCount" : 704664,
+          "totalTimeNanos" : 4891641406,
+          "gainSum" : 3.925097377513602E9,
+          "gainMin" : 3.637978807091713E-12,
+          "gainMax" : 70526.07954232575,
+          "gainMean" : 5570.168729371211,
+          "m2" : 3.926773422419958E13,
+          "gainVariance" : 5.572547231616711E7
+        },
+        "SHIFT" : {
+          "attemptCount" : 417131,
+          "successCount" : 416674,
+          "totalTimeNanos" : 3893530080,
+          "gainSum" : 1.804933847853959E8,
+          "gainMin" : 9.094947017729282E-13,
+          "gainMax" : 12923.7957231135,
+          "gainMean" : 433.17649957847004,
+          "m2" : 1.92022777278886E11,
+          "gainVariance" : 460846.5545699659
+        },
+        "TRANSFER" : {
+          "attemptCount" : 752248,
+          "successCount" : 742294,
+          "totalTimeNanos" : 12642975063,
+          "gainSum" : 2.9642466592923837E9,
+          "gainMin" : 9.094947017729282E-13,
+          "gainMax" : 60502.95895255433,
+          "gainMean" : 3993.3593148975647,
+          "m2" : 1.6423491439084455E13,
+          "gainVariance" : 2.2125318861643035E7
+        }
+      },
+      "totalIterations" : 7826258,
+      "totalImprovements" : 5898783
+    },
+    "constructionStatistics" : {
+      "callCount" : 92754,
+      "totalTimeNanos" : 231366301031,
+      "totalRevenueGain" : 2.1849938216005545E11
+    },
+    "localSearchStatistics" : {
+      "callCount" : 92754,
+      "totalTimeNanos" : 68380580376,
+      "totalRevenueGain" : 5.014298743628007E10
+    },
+    "pathRelinkingStatistics" : {
+      "callCount" : 0,
+      "totalTimeNanos" : 0,
+      "totalRevenueGain" : 0.0
+    }
+  }
+}

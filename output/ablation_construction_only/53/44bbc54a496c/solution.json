@@ -1,0 +1,103 @@
+{
+  "bestSolution" : {
+    "totalRevenue" : 278250.7951788382,
+    "assignments" : [ {
+      "inventoryId" : 0,
+      "commercialIds" : [ ]
+    }, {
+      "inventoryId" : 1,
+      "commercialIds" : [ 11, 26, 22, 3 ]
+    }, {
+      "inventoryId" : 2,
+      "commercialIds" : [ 45, 58, 14, 43, 27, 38, 31, 47, 17 ]
+    }, {
+      "inventoryId" : 3,
+      "commercialIds" : [ 0, 18, 23, 9, 33, 1 ]
+    }, {
+      "inventoryId" : 4,
+      "commercialIds" : [ 56, 7, 59, 35, 13, 29, 8, 15, 28, 24, 42, 16 ]
+    }, {
+      "inventoryId" : 5,
+      "commercialIds" : [ 19, 2, 12, 25, 30, 4, 51, 46 ]
+    }, {
+      "inventoryId" : 6,
+      "commercialIds" : [ 21, 53, 6, 57, 55, 54, 40 ]
+    }, {
+      "inventoryId" : 7,
+      "commercialIds" : [ 20, 39, 41, 5 ]
+    } ]
+  },
+  "checkPoints" : [ {
+    "objective" : 243385.40296494705,
+    "time" : 0.015
+  }, {
+    "objective" : 256982.4145336957,
+    "time" : 0.047
+  }, {
+    "objective" : 261843.09273155662,
+    "time" : 0.076
+  }, {
+    "objective" : 262703.08789344784,
+    "time" : 0.077
+  }, {
+    "objective" : 263362.3978579434,
+    "time" : 0.293
+  }, {
+    "objective" : 267895.1217528817,
+    "time" : 0.327
+  }, {
+    "objective" : 271281.8469598952,
+    "time" : 0.457
+  }, {
+    "objective" : 271615.937033582,
+    "time" : 7.966
+  }, {
+    "objective" : 272777.16037316935,
+    "time" : 13.227
+  }, {
+    "objective" : 276312.2508022381,
+    "time" : 15.087
+  }, {
+    "objective" : 278250.7951788382,
+    "time" : 152.775
+  } ],
+  "additionalInformation" : {
+    "config" : {
+      "runInfo" : {
+        "instanceName" : "53",
+        "seed" : 0
+      },
+      "timeLimitSeconds" : 300,
+      "elitePoolSize" : 1,
+      "vndConfig" : {
+        "neighborhoodSkipProbability" : 0.0,
+        "neighborhoods" : [ ],
+        "strategy" : "FIRST",
+        "selector" : "ADAPTIVE(min=0.05)"
+      },
+      "lowerBound" : 0.5,
+      "upperBound" : 2.0,
+      "updateInterval" : 100
+    },
+    "searchStatistics" : {
+      "moveStatistics" : { },
+      "totalIterations" : 0,
+      "totalImprovements" : 0
+    },
+    "constructionStatistics" : {
+      "callCount" : 1113069,
+      "totalTimeNanos" : 299489895829,
+      "totalRevenueGain" : 2.360298059686787E11
+    },
+    "localSearchStatistics" : {
+      "callCount" : 1113069,
+      "totalTimeNanos" : 33828394,
+      "totalRevenueGain" : 0.0
+    },
+    "pathRelinkingStatistics" : {
+      "callCount" : 0,
+      "totalTimeNanos" : 0,
+      "totalRevenueGain" : 0.0
+    }
+  }
+}
